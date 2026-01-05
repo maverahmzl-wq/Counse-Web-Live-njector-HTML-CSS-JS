@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Counse Live Page Editor",
+  "version": "1.0.0",
+  "description": "Client-side live DOM editor for allowed websites",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}
